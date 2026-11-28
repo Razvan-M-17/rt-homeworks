@@ -39,3 +39,7 @@ modules.order
 
 # Setări locale Docker Compose (porturi, fișierele alese pe server)
 .env
+
+# Secrete tema 04 (cheie API, RabbitMQ, Wi-Fi personal)
+**/secrets.properties
+**/config.local.h

@@ -1,0 +1,11 @@
+// Copiați ca config.local.h (ignorat de git) pentru rețeaua voastră de acasă.
+// config.h îl include automat dacă există, deci nu modificați config.h.
+//
+//   cp config.local.h.example config.local.h
+//
+// Înainte de commit puteți șterge config.local.h: în laborator se folosește iot-demo.
+
+#pragma once
+
+#define WIFI_SSID_VALUE "NumeleReteleiMele"
+#define WIFI_PASSWORD_VALUE "parola-retelei"
